@@ -1,0 +1,3 @@
+{
+  "tests/test_vulnerability_deduplication.py": true
+}

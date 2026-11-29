@@ -1,0 +1,10 @@
+[
+  "tests/test_audit_fixes.py::test_all_10_owasp_modules_execute_without_invalid_url",
+  "tests/test_audit_fixes.py::test_openapi_parser_17_endpoints",
+  "tests/test_audit_fixes.py::test_scope_validator_url_cleaning",
+  "tests/test_audit_fixes.py::test_url_sanitization_in_pydantic_schemas",
+  "tests/test_audit_fixes.py::test_url_sanitization_leading_tab",
+  "tests/test_end_to_end.py::test_complete_security_assessment_workflow",
+  "tests/test_owasp_modules.py::test_all_10_owasp_modules_against_demo_api",
+  "tests/test_owasp_modules.py::test_pdf_report_generation"
+]
